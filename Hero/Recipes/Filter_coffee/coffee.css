@@ -1,0 +1,61 @@
+body {
+  background-color: #FC8019;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  
+}
+.container{
+    width: 80%;
+    height: 80%;
+    margin-top:100px;
+    margin-left:auto;
+    margin-right:auto;
+    background-color: #FFF5E1;
+    border: 2px solid #3E2723;
+    border-radius: 20px;
+    padding:20px;
+    
+
+}
+h1 , h2{
+    color:#3E2723 ;
+    
+}
+.coffee{
+    text-align: center;
+}
+.ingredients ul li {
+    color:#3E2723 ;
+    font-size: 15px;
+    font-weight: 400;
+    margin-left:40px;
+
+
+}
+.steps ul ol li {
+    color:#3E2723 ;
+    font-size: 15px;
+    font-weight: 400;
+   
+}
+.download-btn {
+    display: inline-block;
+  background-color: #FC8019;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+  margin-left: 560px;
+}
+
+.download-btn:hover {
+  background-color: #f3430e;
+}
+.download-btn a {
+  color: #fff;
+  text-decoration: none;
+}

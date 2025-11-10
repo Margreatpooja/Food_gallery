@@ -1,0 +1,96 @@
+body{
+  background-color: #FC8019;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  margin-top: 150px; 
+}
+.container{
+  width: 400px;
+  height: 400px;
+  background-color: #FFF5E1;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border: #3E2723 2px solid;
+}
+.container h1 {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: bold;
+  color: #FC8019;
+  padding-top: 20px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+input[type="text"],
+input[type="password"] {
+  width: 352px;
+  height: 32px;
+  border-radius: 10px;
+  border: 2px solid #3E2723;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+input::placeholder {
+  padding-left: 10px;
+  font-size: 15px;
+  color: #000000;
+  opacity: 70%;
+}   
+.button  {
+  display: inline-block;
+  width: 153px;
+  height: 38px;
+  line-height: 38px; /* centers text vertically */
+  border-radius: 10px;
+  background-color: #FC8019;
+  color: #FFF5E1;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer !important;
+  margin-left: 100px;
+}
+
+.button:hover {
+  background-color: #f85306;
+  text-decoration: none;
+}
+a {
+  text-decoration: none; 
+  color: #FC8019; 
+  font-weight: 100;
+  
+}
+a:hover {
+  text-decoration: underline;
+}
+p {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #000000;
+  opacity: 70%;
+}
+.password {
+  display: block;
+  text-align: right;
+  width: 352px; /* same as input width */
+  font-size: 14px;
+  color: #FC8019;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}

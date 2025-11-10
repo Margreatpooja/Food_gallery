@@ -1,0 +1,72 @@
+body {
+  background-color: #FC8019;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  height: 30px;
+  background-color: #FFF5E1;
+  border: 2px solid #3E2723;
+  margin-top:10px;
+  border-radius: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 30px; /* reduced padding to make it thinner */
+  height: 10px; /* sets overall nav height */
+}
+
+.logo {
+  color: #3E2723;
+  font-weight: bold;
+  font-size: 18px; /* slightly smaller text */
+}
+
+.nav-links,
+.nav-links-right {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li a:hover,
+.nav-links-right li a:hover {
+  cursor: pointer;
+  background-color: #FC8019;
+  color: #FFF5E1;
+  border-radius: 10px;
+  padding: 2px 4px;
+  
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #3E2723;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.main_content  {
+    
+
+  text-align: center;
+  color: #FFF5E1;
+  margin-top: 250px;
+}
+
+.main-content h1 {
+  font-size: 48px;
+  margin: 10px 0;
+  font-weight: 700;
+}
+h1 span {
+  color: #3E2723;
+  font-weight: bold;
+}
